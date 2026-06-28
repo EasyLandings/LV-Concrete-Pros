@@ -84,3 +84,4 @@ exactly as requested, but if you ever want a drop-in modern alternative with
 faster builds and better default Lighthouse performance scores, Vite is the
 common replacement and the React code itself wouldn't need to change.
 # LV-Concrete-Pros
+# LV-Concrete-Pros
